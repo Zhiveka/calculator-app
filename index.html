@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calcualtor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <h2>Calcualtor</h2> 
+
+   <input id="num1" type="number"
+   placeholder="First number">
+   <input id="num2" type="number"
+   placeholder="Second number">
+
+   <div>
+    <button onclick="calc('+')">+</button>
+    <button onclick="calc('-')">-</button>
+    <button onclick="calc('*')">*</button>
+    <button onclick="calc('/')">/</button>
+    <button onclick="clearCalc()">clearCalc</button>
+   </div>
+
+   <div id="result"></div>
+
+   <script src="script.js"></script>
+</body>
+</html>
